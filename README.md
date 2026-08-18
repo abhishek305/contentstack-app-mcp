@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/abhishek305-contentstack-app-mcp-badge.png)](https://mseep.ai/app/abhishek305-contentstack-app-mcp)
+
 # Contentstack App MCP Server
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
